@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #fff0c9, #f5e6ff);
+  overflow: hidden;
+  animation: backgroundGlow 8s infinite alternate;
+}
+
+@keyframes backgroundGlow {
+  from { background: linear-gradient(135deg, #fff0c9, #f5e6ff); }
+  to { background: linear-gradient(135deg, #ffe08a, #e6ccff); }
+}
+
+.container {
+  margin-top: 100px;
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 42px;
+  color: #d4af37;
+  text-shadow: 0 0 15px #ffd700, 0 0 25px #c8a2ff;
+}
+
+p {
+  font-size: 19px;
+  color: #5e2b97;
+  line-height: 1.7;
+}
+
+.question {
+  font-weight: bold;
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 18px;
+  margin: 12px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#yesBtn {
+  background: linear-gradient(45deg, #ffd700, #ffcc33);
+  color: #5e2b97;
+  box-shadow: 0 0 20px #ffd700;
+}
+
+#yesBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 35px #ffd700;
+}
+
+#noBtn {
+  background: linear-gradient(45deg, #d8b4ff, #c084fc);
+  color: #5e2b97;
+  position: relative;
+}
+
+#message {
+  margin-top: 30px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #d4af37;
+  text-shadow: 0 0 15px #ffd700;
+}
+
+/* Stars */
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  animation: fall linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh); opacity: 1; }
+  100% { transform: translateY(110vh); opacity: 0; }
+}
